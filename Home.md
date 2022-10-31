@@ -1,7 +1,7 @@
 В процессе проверки Web проектов, менторы обращают внимание на:
 
 1. [README.md](https://github.com/ShamRail/job4j_requirements/wiki/01.-README);
-2. Структуру репозитория;
+2. <a href="https://github.com/ShamRail/job4j_requirements/wiki/02.-Структура-репозитория" target="blank">Структуру репозитория</a>;
 3. Структуру проекта;
 4. Скрипты миграции;
 5. Слой моделей данных;
