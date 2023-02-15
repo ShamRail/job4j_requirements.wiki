@@ -10,7 +10,7 @@
 8. [Слой сервисов](https://github.com/ShamRail/job4j_requirements/wiki/08.-Слой-сервисов);
 9. [Слой контроллеров](https://github.com/ShamRail/job4j_requirements/wiki/09.-Слой-контроллеров-и-представлений);
 10. [Оформление кода](https://github.com/ShamRail/job4j_requirements/wiki/10.-Оформление-кода);
-11. [Тесты](https://github.com/ShamRail/job4j_requirements/wiki/12.-Тесты).
+11. [Тесты](https://github.com/ShamRail/job4j_requirements/wiki/11.-Тесты).
 
 В этом разделе описываются требования, на соответствие которым проверяются проекты.
 
